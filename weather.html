@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+    <link rel="stylesheet" href="./weather.css">
+</head>
+<body>
+    
+    <div class="conatiner">
+        <!-- ya header ka liay hogya -->
+        <div class="header">
+            <div class="search-box">
+                <input type="text" placeholder="enter your city" class="input-box">
+                <button id="searchbtn">&#x1F50D</button>
+            </div>
+
+        </div>
+
+
+        <!-- ya waether ki body ho gyi -->
+        <div class="weather-body">
+            <img src="https://github.com/CodeTraversal/JavaScript-Projects/blob/main/Weather%20App/assets/cloud.png?raw=true" alt="" class="wather-img">
+
+
+        <div class="weather-box">
+            <p class="temprature">0<sup>°C</sup></p>
+            <p class="description">Light-rain</p>
+        </div>
+
+
+        <!-- weather ki deatails -->
+         <div class="weather-deatils">
+            <div class="humdity">
+                <span class="diagram">&#128167; </span>
+                <div class="text">
+                    <span id="humdity">54%</span>
+                    <p>humdity</p>
+                </div>
+
+            </div>
+
+
+            <div class="wind">
+                <span class="diagram"> &#x2634; </span>
+                <div class="text">
+                    <span id="wind-speed">12km/h</span>
+                    <p>Wind-speed</p>
+                </div>
+
+            </div>
+
+
+
+         </div>
+
+        </div>
+    </div>
+
+
+
+
+
+
+
+<script src="./weather.js"></script>
+
+</body>
+</html>
